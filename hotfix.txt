@@ -1,0 +1,10 @@
+v1.6 Mark XIII: Dynamic Orbiting Reactor • Live Stocks/Crypto • Gmail Inbox Scanner • Code Studio • YT/Spotify Media • Windows Sentinel
+◈ STARK INDUSTRIES // BUILD v1.6 (MARK XIII) PATCH NOTES
+------------------------------------------------------------------
+• DYNAMIC SPEAKING REACTOR: Expands, floats in 2D orbit, and spins rapidly while vocalizing.
+• LIVE ECONOMY & CRYPTO FEED (/market): Real-time BTC, ETH, SOL, S&P 500, NASDAQ, and DOW.
+• GMAIL INBOX SCANNER (/email): Reads your latest unread emails right inside the HUD.
+• J.A.R.V.I.S. CODE ARCHITECT (/code): Built-in IDE window to generate and save Python scripts.
+• MEDIA PLATFORM CONTROL (/yt, /ytmusic, /spotify): Search and play directly on your favorite platform.
+• WINDOWS SENTINEL (JarvisNotifier.py): Background desktop alerts for updates, emails, and tasks.
+• CREATOR SUGGESTIONS (/suggest): Send update ideas and bug reports straight to the creator.
